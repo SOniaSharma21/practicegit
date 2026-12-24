@@ -1,1 +1,1 @@
-this is the git for practice
+this is the github for practice
